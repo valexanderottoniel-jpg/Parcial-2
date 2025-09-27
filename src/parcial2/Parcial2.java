@@ -20,7 +20,7 @@ public class Parcial2 {
     int opc;
         Scanner lector = new Scanner(System.in);
         do {
-            System.out.println("+++++++++++Ccalculadora de matrices parcial IIserie+++++++++++");
+            System.out.println("+++++++++++Ccalculadora de matrices parcial+++++++++++");
             System.out.println("1. (2a) + (3b)");
             System.out.println("2. a - b");
             System.out.println("3. (4a) - (3b)");
